@@ -49,5 +49,3 @@
 ---
 
 ⭐ *Thanks for visiting my GitHub profile! Feel free to explore my repositories and connect with me.*
-## 📊 GitHub Stats
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=preethikapoojary&show_icons=true&theme=github_dark)
