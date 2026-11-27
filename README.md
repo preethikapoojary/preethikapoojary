@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://preethika-poojary.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-preethika--poojary.netlify.app-6366F1?style=for-the-badge&logo=google-chrome&logoColor=white"></a>
+  <a href="https://preethika-poojary.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-preethika--poojary.vercel.app-6366F1?style=for-the-badge&logo=google-chrome&logoColor=white"></a>
   <a href="https://www.linkedin.com/in/preethikapoojary/"><img src="https://img.shields.io/badge/LinkedIn-Preethika-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
   <a href="mailto:preethikapreethika294@gmail.com"><img src="https://img.shields.io/badge/Email-preethikapreethika294@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
 </p>
@@ -33,7 +33,7 @@
 | <img src="https://img.shields.io/badge/Domain-Machine_Learning-blue?style=for-the-badge"> <img src="https://img.shields.io/badge/Interface-Gradio-orange?style=for-the-badge"> |
 | Multi-algorithm classification study analyzing socio-economic indicators (GDP per capita, HDI, literacy rate, life expectancy, and unemployment) to classify Asian countries as Developed, Developing, or Under-developing using Decision Tree, Logistic Regression, and Random Forest models with an interactive Gradio UI. |
 | 🛠️ **Tech Stack:** Python, Pandas, Scikit-learn, Matplotlib, Seaborn, Gradio |
-| 🔗 [**View on Portfolio**](https://preethika-poojary.netlify.app/projects/ai-insights-into-asias-development-landscape-a-multi-algorithm-classification-study) |
+| 🔗 [**View on Portfolio**](https://preethika-poojary.vercel.app/projects/ai-insights-into-asias-development-landscape-a-multi-algorithm-classification-study) |
 
 <br>
 
@@ -50,7 +50,7 @@
 | <img src="https://img.shields.io/badge/Domain-DBMS-blue?style=for-the-badge"> <img src="https://img.shields.io/badge/Database-SQL-4169E1?style=for-the-badge"> |
 | Database-driven management system designed to organize donor records, blood inventory, patients, staff, and blood requests with accurate availability tracking. |
 | 🛠️ **Tech Stack:** SQL, MySQL, Relational Database Design |
-| 🔗 [**View on Portfolio**](https://preethika-poojary.netlify.app/projects/blood-bank-management-system) |
+| 🔗 [**View on Portfolio**](https://preethika-poojary.vercel.app/projects/blood-bank-management-system) |
 
 <br>
 
@@ -59,7 +59,7 @@
 | <img src="https://img.shields.io/badge/Domain-Desktop_App-success?style=for-the-badge"> <img src="https://img.shields.io/badge/Stack-JavaFX_+_SQLite-black?style=for-the-badge"> |
 | Desktop application built to streamline event creation, participant registration, attendance tracking, automated folder organization, and CSV report exports using JDBC. |
 | 🛠️ **Tech Stack:** Java, JavaFX, SQLite, JDBC, SQL |
-| 🔗 [**View on Portfolio**](https://preethika-poojary.netlify.app/projects/event-management-system) |
+| 🔗 [**View on Portfolio**](https://preethika-poojary.vercel.app/projects/event-management-system) |
 
 ---
 
