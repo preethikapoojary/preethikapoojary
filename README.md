@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/hero.svg?v=1" width="100%" alt="Preethika Poojary — Aspiring Software Engineer & AI/ML Enthusiast" />
+  <img src="assets/hero.svg?v=2" width="100%" alt="Preethika Poojary — Aspiring Software Engineer & AI/ML Enthusiast" />
 </div>
 
 <br />
@@ -30,21 +30,23 @@
 <br />
 
 <div align="center">
-  <img src="assets/id-dashboard.svg?v=1" width="100%" alt="Developer ID Card and Academic Highlights" />
+  <img src="assets/id-dashboard.svg?v=2" width="100%" alt="Developer ID Card and Academic Highlights" />
 </div>
 
 <br />
 
 <div align="center">
-  <img src="assets/connect.svg?v=1" width="100%" alt="Connect with Preethika Poojary" />
+  <img src="assets/connect.svg?v=2" width="100%" alt="Connect with Preethika Poojary" />
 </div>
 
+<br />
+
 <p align="center">
-  <a href="https://preethika-poojary.vercel.app">Portfolio</a>
-  &nbsp;&middot;&nbsp;
-  <a href="https://www.linkedin.com/in/preethikapoojary/">LinkedIn</a>
-  &nbsp;&middot;&nbsp;
-  <a href="https://github.com/preethikapoojary">GitHub — @preethikapoojary</a>
-  &nbsp;&middot;&nbsp;
-  <a href="mailto:preethikapreethika294@gmail.com">Email — preethikapreethika294@gmail.com</a>
+  <a href="https://preethika-poojary.vercel.app"><strong>Portfolio</strong> — preethika-poojary.vercel.app</a>
+  &nbsp;&nbsp;&middot;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/preethikapoojary/"><strong>LinkedIn</strong> — /in/preethikapoojary</a>
+  &nbsp;&nbsp;&middot;&nbsp;&nbsp;
+  <a href="https://github.com/preethikapoojary"><strong>GitHub</strong> — @preethikapoojary</a>
+  &nbsp;&nbsp;&middot;&nbsp;&nbsp;
+  <a href="mailto:preethikapreethika294@gmail.com"><strong>Email</strong> — preethikapreethika294@gmail.com</a>
 </p>
