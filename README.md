@@ -7,8 +7,7 @@
 
 <br />
 
-<!-- Profile Views + Social Badges -->
-<img src="https://komarev.com/ghpvc/?username=preethikapoojary&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile Views" />
+<!-- Social Badges -->
 <a href="https://preethika-poojary.vercel.app"><img src="https://img.shields.io/badge/Portfolio-preethika--poojary.vercel.app-111111?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/preethikapoojary/"><img src="https://img.shields.io/badge/LinkedIn-preethikapoojary-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:preethikapreethika294@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
@@ -85,5 +84,7 @@
 ---
 
 <div align="center">
+  <img src="https://komarev.com/ghpvc/?username=preethikapoojary&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile Views" />
+  <br /><br />
   <sub>Explore my full portfolio, experience, certificates &amp; blog at <a href="https://preethika-poojary.vercel.app"><strong>preethika-poojary.vercel.app</strong></a> ✨</sub>
 </div>
