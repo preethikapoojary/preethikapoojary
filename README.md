@@ -2,7 +2,7 @@
 
 <!-- Animated Typing Header -->
 <a href="https://preethika-poojary.vercel.app">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Hi%2C+I'm+Preethika+Poojary+%F0%9F%91%8B;B.E.+CSE+%40+NMAMIT+%C2%B7+CGPA+9.4;AI%2FML+%26+NLP+Enthusiast+%C2%B7+Full-Stack+Builder" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Hi%2C+I'm+Preethika+Poojary+%F0%9F%91%8B;B.E.+ISE+%40+NMAMIT+%C2%B7+CGPA+9.4;AI%2FML+%26+NLP+Enthusiast+%C2%B7+Full-Stack+Builder" alt="Typing SVG" />
 </a>
 
 <br />
