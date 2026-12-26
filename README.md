@@ -66,20 +66,20 @@
 ### 📊 GitHub Analytics & Activity
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=preethikapoojary&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Preethika's GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=preethikapoojary&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=preethikapoojary&theme=tokyonight" alt="Contribution Graph & Profile Summary" />
+</div>
+
+<br />
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=preethikapoojary&theme=tokyonight" alt="GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=preethikapoojary&theme=tokyonight" alt="Top Languages" />
 </div>
 
 <br />
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=preethikapoojary&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</div>
-
-<br />
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=preethikapoojary&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Activity Graph" />
 </div>
 
 ---
