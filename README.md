@@ -18,7 +18,7 @@
 
 ### ✨ About Me
 
-- 🎓 **B.E. in Computer Science & Engineering** @ NMAM Institute of Technology (**CGPA: 9.4**)
+- 🎓 **B.E. in Information Science & Engineering** @ NMAM Institute of Technology (**CGPA: 9.4**)
 - 🤖 **AI/ML & NLP Enthusiast** — building text classifiers, intelligent assistants, and full-stack web apps
 - 🏆 **1st Place Winner** — *The Startup Chase 2.0* (IIC, NMAMIT · Oct 2026)
 - 🚀 **Team Leader** — *Nexathon 2026* (24-Hour National Hackathon) & **Smart India Hackathon (SIH) 2026**
